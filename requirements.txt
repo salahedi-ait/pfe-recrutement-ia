@@ -1,0 +1,12 @@
+pandas
+requests
+beautifulsoup4
+sqlalchemy
+psycopg2-binary
+python-dotenv
+fastapi
+uvicorn
+python-jose[cryptography]
+passlib[bcrypt]
+scikit-learn
+google-cloud-bigquery
